@@ -1,0 +1,20 @@
+# Model weights
+*.pth
+*.pt
+*.ckpt
+*.safetensors
+
+# Dataset files
+data/
+*.csv
+*.zip
+
+# Python files and environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets
+.env
