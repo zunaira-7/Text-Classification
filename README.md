@@ -10,8 +10,7 @@ Important: this is a text classifier, not a fact-checking service. Predictions r
 - `inference_049.py` — local inference script.
 - `length_histogram.png` — raw article-length histogram generated during Task 3.1.
 - `requirements.txt` — Python package requirements.
-- `Text_Classification_Report_Roll_049_UPDATED.pdf` — updated report.
-- `Text_Classification_Report_Roll_049_UPDATED.docx` — editable report.
+- `Text_Classification_Report_Roll_MSDS25049.docx` — editable report.
 - Model checkpoints (`.pth`) — keep the chosen checkpoint in the inference folder or provide its full path.
 
 ## Dataset
