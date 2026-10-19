@@ -1,4 +1,4 @@
-# News Article Text Classification — Roll No. 049
+# News Article Text Classification — Roll No. MSDS25049
 
 ## Overview
 This project classifies news article text into model-predicted `REAL` and `FAKE` classes. It includes an EmbeddingBag baseline, an LSTM classifier, sequence-length experiments, and a local inference script.
@@ -56,7 +56,7 @@ With `batch_size=32` and `max_len=-1`, articles retain different token lengths. 
 ## Submission checklist
 - Confirm source and inference scripts are included.
 - Include the histogram and required figures.
-- Verify checkpoint architecture/configuration and add the Google Drive shareable checkpoint URL here: **[ADD CHECKPOINT LINK]**.
+- Verify checkpoint architecture/configuration and add the Google Drive shareable checkpoint URL here: **[https://drive.google.com/drive/folders/1WTgS-KAgf_RDrBrk8PD6uK0opR3Yboe-?usp=drive_link]**.
 - Include the ChatGPT conversation link if the assignment requires disclosure of AI assistance.
 - Use a private GitHub repository and meaningful commits if required; add the TA as collaborator.
 - Ensure filenames in the report, README, and repository match.
