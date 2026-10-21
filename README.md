@@ -52,11 +52,6 @@ python inference_049.py --checkpoint final_lstm_15epochs.pth --text "Paste a com
 ## Why Experiment 4 failed
 With `batch_size=32` and `max_len=-1`, articles retain different token lengths. The batching code calls `torch.stack()`, which requires equal tensor dimensions. A 140-token sequence and a 517-token sequence cannot be stacked. Fixed-length or dynamic padding resolves this; batch size 1 also avoids this specific mismatch. In this assignment configuration, the error demonstrates why padding is required.
 
-## Submission checklist
-- Confirm source and inference scripts are included.
-- Include the histogram and required figures.
-- Verify checkpoint architecture/configuration and add the Google Drive shareable checkpoint URL here: **[https://drive.google.com/drive/folders/1WTgS-KAgf_RDrBrk8PD6uK0opR3Yboe-?usp=drive_link]**.
-- Include the ChatGPT conversation link if the assignment requires disclosure of AI assistance.
-- Use a private GitHub repository and meaningful commits if required; add the TA as collaborator.
-- Ensure filenames in the report, README, and repository match.
-chatgpt: **https://chatgpt.com/share/6ad910be-36dc-83ee-9ad8-d0ecff00da8e**
+## Links
+- Google Drive shareable checkpoint URL here: **[https://drive.google.com/drive/folders/1WTgS-KAgf_RDrBrk8PD6uK0opR3Yboe-?usp=drive_link]**.
+- Chatgpt: **https://chatgpt.com/share/6ad910be-36dc-83ee-9ad8-d0ecff00da8e**
