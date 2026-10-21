@@ -59,3 +59,4 @@ With `batch_size=32` and `max_len=-1`, articles retain different token lengths. 
 - Include the ChatGPT conversation link if the assignment requires disclosure of AI assistance.
 - Use a private GitHub repository and meaningful commits if required; add the TA as collaborator.
 - Ensure filenames in the report, README, and repository match.
+chatgpt: **https://chatgpt.com/share/6ad910be-36dc-83ee-9ad8-d0ecff00da8e**
